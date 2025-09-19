@@ -112,8 +112,8 @@ Cada miembro del grupo revisó el trabajo de otro:
 ---
 
 ## 10. Avanzado PRO – GitHub Actions
-# CI: validar `.txt` no vacíos
 
+CI: validar `.txt` no vacíos
 * **Archivo**: `.github/workflows/ci.yml`
 * **Cuándo corre**: en cada **pull\_request** y en **push** a `main`.
 * **Qué hace**:
