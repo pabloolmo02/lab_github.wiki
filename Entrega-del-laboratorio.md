@@ -17,7 +17,7 @@
 - Se añadió un archivo `.gitignore` y una licencia.
 
 📷 *Captura realizada desde el usuario de Pablo Olmo (por eso no aparece como colaborador):*
-
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/1.png)
 
 
 ---
@@ -31,6 +31,7 @@ Se crearon los primeros issues para distribuir el trabajo entre los miembros del
 - `Issue #3`: Crear archivo `historia.txt` → asignado a D
 
 Cada issue fue documentado con título, descripción y asignación correspondiente.
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/2.png)
 
 ---
 
@@ -43,6 +44,7 @@ Cada miembro creó su rama siguiendo la convención `feature/...` y desarrolló 
 - **D** creó `feature/historia` y añadió `historia.txt`
 
 Los commits incluyeron descripciones detalladas del contenido añadido.
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/3.png)
 
 ---
 
@@ -56,6 +58,8 @@ Durante la revisión:
 - Se rechazó (simuladamente) uno de los PRs para representar un proceso real de revisión y mejora.
 - El miembro correspondiente hizo los cambios solicitados y volvió a subir el PR corregido.
 
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/4.png)
+
 ---
 
 ## 5. 📝 Nuevas Issues (A)
@@ -66,6 +70,8 @@ Se asignó a **A** una nueva mejora a través del siguiente issue:
 
 Se creó la rama `enhancement/manual-usuario`, se realizaron mejoras al archivo y se subió un nuevo PR hacia `main`.
 
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/5.png)
+
 ---
 
 ## 6. ⚔️ Conflicto intencionado
@@ -75,6 +81,9 @@ Para practicar la resolución de conflictos:
 - Se generó un conflicto en el archivo `manual-usuario.txt` entre dos ramas distintas.
 - El conflicto fue resuelto manualmente en la rama local.
 - Posteriormente, se hizo el merge de forma limpia hacia `main`.
+
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/1.png)
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/1.png)
 
 ---
 
