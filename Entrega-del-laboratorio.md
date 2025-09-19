@@ -30,7 +30,6 @@ Se crearon los primeros issues para distribuir el trabajo entre los miembros del
 - `Issue #2`: Crear archivo `manual-usuario.txt` → asignado a C  
 - `Issue #3`: Crear archivo `historia.txt` → asignado a D
 
-Cada issue fue documentado con título, descripción y asignación correspondiente.
 ![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/2.png)
 
 ---
@@ -43,7 +42,6 @@ Cada miembro creó su rama siguiendo la convención `feature/...` y desarrolló 
 - **C** creó `feature/manual` y añadió `manual-usuario.txt`
 - **D** creó `feature/historia` y añadió `historia.txt`
 
-Los commits incluyeron descripciones detalladas del contenido añadido.
 ![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/3.png)
 
 ---
@@ -51,8 +49,6 @@ Los commits incluyeron descripciones detalladas del contenido añadido.
 ## 4. Revisión de PRs y rechazo simulado
 
 Se subieron las ramas y se crearon Pull Requests (PR) hacia `main`.
-
-Durante la revisión:
 
 - Se aceptaron algunos PRs tras revisión.
 - Se rechazó (simuladamente) uno de los PRs para representar un proceso real de revisión y mejora.
@@ -82,8 +78,10 @@ Para practicar la resolución de conflictos:
 - El conflicto fue resuelto manualmente en la rama local.
 - Posteriormente, se hizo el merge de forma limpia hacia `main`.
 
-![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/1.png)
-![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/1.png)
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/6.png)
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/7.png)
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/8.png)
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/9.png)
 
 ---
 
@@ -91,31 +89,21 @@ Para practicar la resolución de conflictos:
 
 Cada miembro del grupo revisó el trabajo de otro:
 
-- Se asignaron PRs entre compañeros para revisión cruzada.
-- Se añadieron comentarios y sugerencias en GitHub.
-- Los autores realizaron ajustes en base al feedback recibido.
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/10.png)
 
 ---
 
 ## 8. Tag y Release
 
 - Se creó un tag (`v1.0.0`) desde la rama `main`.
-- Se generó un **Release** desde GitHub incluyendo:
-  - Archivos agregados
-  - Cambios realizados
-  - Notas de la versión
+- Se generó un **Release** desde GitHub
 
-Esto permitió una distribución clara de la primera versión del proyecto.
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/11.png)
 
 ---
 
-## 9. Avanzado PRO – GitHub Actions
+## 10. Avanzado PRO – GitHub Actions
 
-Se configuró una **GitHub Action** para automatizar el flujo del proyecto:
-
-- Se añadió un workflow en `.github/workflows/` para ejecutar pruebas (o simplemente validar pushes).
-- Se ejecutó automáticamente en cada push y pull request a `main`.
-- Se verificó que el CI (Integración Continua) funcionara correctamente.
 
 ---
 
