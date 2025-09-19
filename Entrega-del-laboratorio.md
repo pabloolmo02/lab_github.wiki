@@ -1,16 +1,16 @@
-# 🧪 LABORATORIO COLABORATIVO EN GITHUB
+# LABORATORIO COLABORATIVO EN GITHUB
 
 **Autores:**
 - Aimar Barranco Loukili como *Trabajador B*
 - Pablo Olmo López como *Trabajador C*
 - Juan David Olivera González como *Trabajador D*
 
-📎 **Enlace al repositorio:**  
+**Enlace al repositorio:**  
 [https://github.com/pabloolmo02/lab_grupo1](https://github.com/pabloolmo02/lab_grupo1)
 
 ---
 
-## 1. 🛠️ Preparación del repositorio
+## 1. Preparación del repositorio
 
 - Se creó un nuevo repositorio público llamado **`lab_grupo1`** bajo la cuenta de Pablo Olmo.
 - Se configuraron las opciones iniciales del repositorio: descripción, visibilidad y README.
@@ -22,7 +22,7 @@
 
 ---
 
-## 2. 🗂️ Creación de Issues iniciales
+## 2. Creación de Issues iniciales
 
 Se crearon los primeros issues para distribuir el trabajo entre los miembros del equipo:
 
@@ -35,7 +35,7 @@ Cada issue fue documentado con título, descripción y asignación correspondien
 
 ---
 
-## 3. 🧱 Desarrollo inicial (B, C, D)
+## 3. Desarrollo inicial (B, C, D)
 
 Cada miembro creó su rama siguiendo la convención `feature/...` y desarrolló su parte:
 
@@ -48,7 +48,7 @@ Los commits incluyeron descripciones detalladas del contenido añadido.
 
 ---
 
-## 4. 🔍 Revisión de PRs y rechazo simulado
+## 4. Revisión de PRs y rechazo simulado
 
 Se subieron las ramas y se crearon Pull Requests (PR) hacia `main`.
 
@@ -62,7 +62,7 @@ Durante la revisión:
 
 ---
 
-## 5. 📝 Nuevas Issues (A)
+## 5. Nuevas Issues (A)
 
 Se asignó a **A** una nueva mejora a través del siguiente issue:
 
@@ -74,7 +74,7 @@ Se creó la rama `enhancement/manual-usuario`, se realizaron mejoras al archivo 
 
 ---
 
-## 6. ⚔️ Conflicto intencionado
+## 6. Conflicto intencionado
 
 Para practicar la resolución de conflictos:
 
@@ -87,7 +87,7 @@ Para practicar la resolución de conflictos:
 
 ---
 
-## 7. 🔄 Revisiones cruzadas
+## 7. Revisiones cruzadas
 
 Cada miembro del grupo revisó el trabajo de otro:
 
@@ -97,7 +97,7 @@ Cada miembro del grupo revisó el trabajo de otro:
 
 ---
 
-## 8. 🏷️ Tag y Release
+## 8. Tag y Release
 
 - Se creó un tag (`v1.0.0`) desde la rama `main`.
 - Se generó un **Release** desde GitHub incluyendo:
@@ -109,7 +109,7 @@ Esto permitió una distribución clara de la primera versión del proyecto.
 
 ---
 
-## 9. 🚀 Avanzado PRO – GitHub Actions
+## 9. Avanzado PRO – GitHub Actions
 
 Se configuró una **GitHub Action** para automatizar el flujo del proyecto:
 
@@ -119,5 +119,5 @@ Se configuró una **GitHub Action** para automatizar el flujo del proyecto:
 
 ---
 
-### ✅ Fin del laboratorio
+### Fin del laboratorio
 
