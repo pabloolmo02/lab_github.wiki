@@ -16,7 +16,7 @@
 - Se configuraron las opciones iniciales del repositorio: descripción, visibilidad y README.
 - Se añadió un archivo `.gitignore` y una licencia.
 
-📷 *Captura realizada desde el usuario de Pablo Olmo (por eso no aparece como colaborador):*
+ *Captura realizada desde el usuario de Pablo Olmo (por eso no aparece como colaborador):*
 ![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/1.png)
 
 
