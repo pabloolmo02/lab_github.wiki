@@ -102,6 +102,15 @@ Cada miembro del grupo revisó el trabajo de otro:
 
 ---
 
+## 9. (Opcional) Contribución externa
+
+- Otro grupo o un fork añade agradecimientos.txt .
+- Abre PR desde su fork.
+
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/12.png)
+
+---
+
 ## 10. Avanzado PRO – GitHub Actions
 
 
