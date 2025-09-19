@@ -112,7 +112,17 @@ Cada miembro del grupo revisó el trabajo de otro:
 ---
 
 ## 10. Avanzado PRO – GitHub Actions
+# CI: validar `.txt` no vacíos
 
+* **Archivo**: `.github/workflows/ci.yml`
+* **Cuándo corre**: en cada **pull\_request** y en **push** a `main`.
+* **Qué hace**:
+  1. Hace *checkout* del repo.
+  2. Determina qué `.txt` revisar:
+     * En **PR**: solo los `.txt` modificados.
+
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/13.png)
+![alt](https://github.com/pabloolmo02/lab_grupo1/blob/main/ImgWiki/14.png)
 
 ---
 
