@@ -1,5 +1,4 @@
-# Entrega del laboratorio
-# LABORATORIO COLABORATIVO EN GITHUB
+# ENTREGA DEL LABORATORIO
 
 **Autores:**
 - Aimar Barranco Loukili como *Trabajador B*
